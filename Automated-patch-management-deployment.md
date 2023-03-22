@@ -9,7 +9,7 @@
 
 Automated patch management helps provide the latest system and security updates to your workstations, even when your workstation is off premise. Automated patching minimize delays and interruptions for you by eliminating in-person appointments with a technician to install missed updates.
 
-## Your Experience
+## Your experience
 
 When your machine is ready to install the update, you will see the following notification to restart:
 
