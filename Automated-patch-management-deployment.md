@@ -11,7 +11,7 @@ Automated patch management helps provide the latest system and security updates 
 
 ## Your experience
 
-When your machine is ready to install the update, you will see the following notification to restart:
+When your machine is ready to install the update, you will see the following notification window:
 
 ![image](https://user-images.githubusercontent.com/128557710/227048117-40f02137-a4cc-492f-9166-00b9a98eaf12.png)
 
