@@ -5,7 +5,7 @@
 
 [Organization] IT will continue to schedule and send updates to your workstations. If your workstation is offline during a scheduled update, your workstation will now receive and install the update when it connects to the Internet ([organization] network, home network, hotspot).
 
-## Benefits
+## Impact
 
 Automated patch management helps provide the latest system and security updates to your workstations, even when your workstation is off premise. Automated patching minimize delays and interruptions for you by eliminating in-person appointments with a technician to install missed updates.
 
