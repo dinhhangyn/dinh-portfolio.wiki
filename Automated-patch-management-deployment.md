@@ -20,6 +20,4 @@ When your machine is ready to install the update, you will see the following not
 3. Select to restart your machine before the timer is over.
 4. Select to minimize the notification window until 1 minute before your computer restarts.
 
----
-**NOTE:** The options above are determined by [governing agency].
----
+> **NOTE:** The options above are determined by [governing agency].
