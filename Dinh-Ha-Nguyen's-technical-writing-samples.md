@@ -1,0 +1,1 @@
+Hello. My technical writing samples are shared below. Samples contain some redactions.
