@@ -1,0 +1,25 @@
+# Announcement
+[Organization] IT is deploying automated patch management using [product] to all workstations on March 21, 2023.
+
+## What will change?
+
+[Organization] IT will continue to schedule and send updates to your workstations. If your workstation is offline during a scheduled update, your workstation will now receive and install the update when it connects to the Internet ([organization] network, home network, hotspot).
+
+## Benefits
+
+Automated patch management helps provide the latest system and security updates to your workstations, even when your workstation is off premise. Automated patching minimize delays and interruptions for you by eliminating in-person appointments with a technician to install missed updates.
+
+## Your Experience
+
+When your machine is ready to install the update, you will see the following notification to restart:
+
+![image](https://user-images.githubusercontent.com/128557710/227048117-40f02137-a4cc-492f-9166-00b9a98eaf12.png)
+
+1. A 15-minute countdown displays time left until your computer restarts.
+2. Click I need more time. Extend the timer for 240 minute(s) to extend the timer for 4 hours.
+3. Select to restart your machine before the timer is over.
+4. Select to minimize the notification window until 1 minute before your computer restarts.
+
+---
+**NOTE:** The options above are determined by [governing agency].
+---
