@@ -17,7 +17,7 @@ When your machine is ready to install the update, you will see the following not
 
 1. A 15-minute countdown displays time left until your computer restarts.
 2. Click _I need more time. Extend the timer for 240 minute(s)_ to extend the timer for 4 hours.
-3. Select to restart your machine before the timer is over.
-4. Select to minimize the notification window until 1 minute before your computer restarts.
+3. Select _I'm ready; restart now._ to restart your machine before the timer is over.
+4. Select _Minimize this window until one minute before restart._ to minimize the notification window until 1 minute before your computer restarts.
 
 > **NOTE:** The options above are determined by [governing agency].
