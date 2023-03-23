@@ -1,13 +1,13 @@
-Below is an explanation sample written for a government agency deploying automated patches. The users are non-technical.
+Below is an explanation sample written for a government agency implementing cloud-based automated patches. The users are non-technical.
 
 ---
 
 # Automated patch management deployment
-[Organization] IT is deploying automated patch management using [product] to all workstations on March 21, 2023.
+To help keep your workstations updated with fewer interruptions, [Organization] IT is deploying automated patch management using [product] to all workstations on March 21, 2023.
 
 ## What will change?
 
-[Organization] IT will continue to schedule and send updates to your workstations. If your workstation is offline during a scheduled update, your workstation will now receive and install the update when it connects to the Internet ([organization] network, home network, hotspot).
+[Organization] IT will continue to schedule and send updates to your workstations. But if your workstation is offline during a scheduled update, your workstation will now receive and install the update when it connects to the Internet. The Internet connection can be from a personal network or hotspot.
 
 ### Impact
 
