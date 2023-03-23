@@ -46,8 +46,8 @@ A Helpdesk ticket is opened for local merge form issues and assigned to the desi
 The Business Analyst's tasks include:
 * [Reviewing and creating new forms](link-to-how-to-guide)
 * [Updating existing forms](link-to-how-to-guide)
-* Resolving CIT [issues related to forms](link-to-tickets)
-* Tracking [governing agency] [policies](link-to-policy-feed) affecting forms
+* Resolving [CIT issues related to forms](link-to-tickets)
+* Tracking [[governing agency] policies](link-to-policy-feed)
 
 Local merge forms are located on the following servers:
 * [Server 1]
