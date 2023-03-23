@@ -8,7 +8,7 @@ To complete your soft token setup, create a PIN by connecting to the [organizati
 
 ## What you need
 * [Organization]-issued laptop
-* Mobile device with [product]'s **Authenticator** application and soft token
+* Mobile device with [product]'s **Authenticator** app and soft token
 * Internet connection using person network or hotspot
 
 ## Instructions
@@ -53,7 +53,7 @@ Your configured soft token and PIN is used to generate a random 8-digit passcode
 ## What you need
 
 * [Organization]-issued laptop
-* Mobile device with [product]'s **Authenticator** application and soft token
+* Mobile device with [product]'s **Authenticator** app and soft token
 * Internet connection using person network or hotspot
 
 ## Instructions
