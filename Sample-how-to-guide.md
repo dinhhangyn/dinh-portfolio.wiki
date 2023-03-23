@@ -1,3 +1,7 @@
+Below are two how-to guides created for a government agency adopting multi-factor authentication (MFA). The users are non-technical and were provided separate documentation to explain MFA, VPN, and the authentication application.
+
+---
+
 # Create soft token PIN using VPN
 
 To complete your soft token setup, create a PIN by connecting to the [organization]'s Virtual Private Network (VPN). The steps below are only required once per soft token.
