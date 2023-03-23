@@ -50,7 +50,7 @@ Your configured soft token and PIN is used to generate a random 8-digit passcode
 * Mobile device with [product]'s **Authenticator** application and soft token
 * Internet connection using person network or hotspot
 
-##Instructions
+## Instructions
 
 1. Connect your laptop to a personal network or hotspot
 2. On your mobile device, open the **Authenticator** application
