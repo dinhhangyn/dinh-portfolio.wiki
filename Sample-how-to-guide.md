@@ -34,7 +34,11 @@ To complete your soft token setup, create a PIN by connecting to the [organizati
 4. Click **Continue**
  > **NOTE**: "_Login failed._" will appear in the [VPN application] window. Disregard this message.
 
-To sign in using your PIN, see Connect to VPN with configured soft token
+To sign in using your PIN, see [Connect to VPN with configured soft token](#connect-to-vpn-with-configured-soft-token).
+
+Contact Helpdesk at [phone number] or [email address] for assistance.
+
+---
 
 # Connect to VPN with configured soft token
 
@@ -54,3 +58,6 @@ Your configured soft token and PIN is used to generate a random 8-digit passcode
 4. Tap **Submit** to generate a random 8-digit passcode
 5. On your computer in the _password_ field, enter the passcode
 6. Click **OK**
+> **NOTE**: If "_login failed_" appears, confirm you are entering the generated passcode before the 60-second timer ends. If you continue to see "_login failed_", contact Helpdesk.
+
+Contact Helpdesk at [phone number] or [email address] for assistance.
