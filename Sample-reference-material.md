@@ -41,7 +41,7 @@ A Helpdesk ticket is opened for state merge forms issues, then submitted to [gov
 ### Local merge forms
 
 A Helpdesk ticket is opened for local merge form issues and assigned to the designated Business Analyst.
-> **NOTE**: The Business Analyst are expected to collaborate with the user, Development team, Admins, or [governing agency] to resolve local merge form tickets.
+> **NOTE**: The Business Analyst are expected to collaborate with the user, Development team, Admins, or [governing agency] and assign sub-tasks as needed to resolve local merge form issues.
 
 The Business Analyst's tasks include:
 * [Reviewing and creating new forms](link-to-how-to-guide)
