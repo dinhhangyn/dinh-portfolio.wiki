@@ -15,8 +15,8 @@ To complete your soft token setup, create a PIN by connecting to the [organizati
 
 1. In the bottom-right corner of your taskbar, click the **^** icon
 2. Left-click the [VPN application] icon
-3. Click Connect
-4. In the username field, enter your [organization] network ID
+3. Click **Connect**
+4. In the _username_ field, enter your [organization] network ID
 
 ### Generate and enter your first randomly generated passcode
 
@@ -27,11 +27,11 @@ To complete your soft token setup, create a PIN by connecting to the [organizati
 
 ### Create your soft token PIN
 
-1. On your laptop in the Answer: field, enter a 4 to 8-digit PIN
+1. On your laptop in the _Answer:_ field, enter a 4 to 8-digit PIN
  > ⚠ Your PIN can't begin with zero.
 2. Click **Continue**
 3. Enter your PIN again
-4. Click Continue
+4. Click **Continue**
  > **NOTE**: "_Login failed._" will appear in the [VPN application] window. Disregard this message.
 
 ### Sign-in using your soft token and PIN
