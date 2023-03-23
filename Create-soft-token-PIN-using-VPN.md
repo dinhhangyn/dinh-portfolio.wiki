@@ -32,7 +32,7 @@ To complete your soft token setup, create a PIN by connecting to the [organizati
 2. Click **Continue**
 3. Enter your PIN again
 4. Click Continue
- > **NOTE**: A _Login failed._ message will appear in the [VPN application] window. Disregard this message.
+ > **NOTE**: "_Login failed._" will appear in the [VPN application] window. Disregard this message.
 
 ### Sign-in using your soft token and PIN
 
