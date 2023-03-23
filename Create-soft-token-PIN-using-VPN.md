@@ -9,23 +9,23 @@ To complete your soft token setup, create a PIN by connecting to the [organizati
 
 ## Instructions
 
-### Verify your laptop is connected to your personal network or hotspot
+### Step 1: Connect your laptop to a personal network or hotspot
 
-### Open [VPN application] to connect to the [organization]'s network
+### Step 2: Connect to the [organization]'s network using [VPN application]
 
 1. In the bottom-right corner of your taskbar, click the **^** icon
 2. Left-click the [VPN application] icon
 3. Click **Connect**
 4. In the _username_ field, enter your [organization] network ID
 
-### Generate and enter your first randomly generated passcode
+### Step 3: Generate and enter your first randomly generated passcode
 
 1. On your mobile device, open **Authenticator**
 2. Tap **Submit** to generate a random 8-digit passcode
 3. On your laptop in the _password_ field, enter the generated passcode without spaces
 4. Click **OK**
 
-### Create your soft token PIN
+### Step 4: Create your soft token PIN
 
 1. On your laptop in the _Answer:_ field, enter a 4 to 8-digit PIN
  > ⚠ Your PIN can't begin with zero.
@@ -34,10 +34,23 @@ To complete your soft token setup, create a PIN by connecting to the [organizati
 4. Click **Continue**
  > **NOTE**: "_Login failed._" will appear in the [VPN application] window. Disregard this message.
 
-### Sign-in using your soft token and PIN
+To sign in using your PIN, see Connect to VPN with configured soft token
 
-1. On your mobile device, open the **Authenticator** application
-2. In the _Enter [product] PIN_ field, enter your PIN
-3. Tap **Submit** to generate a random 8-digit passcode
-4. On your computer in the _password_ field, enter the passcode
-5. Click **OK**
+# Connect to VPN with configured soft token
+
+Your configured soft token and PIN is used to generate a random 8-digit passcode to connect to [organization]'s VPN.
+
+## What you need
+
+* [Organization]-issued laptop
+* Mobile device with [product]'s **Authenticator** application and soft token
+* Internet connection using person network or hotspot
+
+##Instructions
+
+1. Connect your laptop to a personal network or hotspot
+2. On your mobile device, open the **Authenticator** application
+3. In the _Enter [product] PIN_ field, enter your PIN
+4. Tap **Submit** to generate a random 8-digit passcode
+5. On your computer in the _password_ field, enter the passcode
+6. Click **OK**
