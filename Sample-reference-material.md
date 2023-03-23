@@ -23,7 +23,7 @@ When a user generates a document using a merge form, CIT generates a temp data f
 3. Letter merge fields mapped to CIT variables
 4. Letter code, agency name, and revision date located in footer
 
-### [CIT] requirements
+### CIT requirements
 
 1. File placed in [file path] on CIT servers
 2. Letter code created on [screen code]
