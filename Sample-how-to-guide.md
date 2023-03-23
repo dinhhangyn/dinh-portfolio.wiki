@@ -34,7 +34,7 @@ To complete your soft token setup, create a PIN by connecting to the [organizati
 4. Click **Continue**
  > **NOTE**: "_Login failed._" will appear in the [VPN application] window. Disregard this message.
 
-To sign into VPN using your PIN, see [Connect to VPN with configured soft token](#connect-to-vpn-with-configured-soft-token).
+To sign into [VPN application] using your PIN, see [Connect to VPN with configured soft token](#connect-to-vpn-with-configured-soft-token).
 
 Contact Helpdesk at [phone number] or [email address] for assistance.
 
