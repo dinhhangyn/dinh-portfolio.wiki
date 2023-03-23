@@ -7,7 +7,7 @@ To help keep your workstations updated with fewer interruptions, [Organization] 
 
 ## What will change?
 
-[Organization] IT will continue to schedule and send updates to your workstations. But if your workstation is offline during a scheduled update, your workstation will now receive and install the update when it connects to the Internet. The internet connection can be from a personal network or hotspot, not just [organization]'s network.
+[Organization] IT will continue to schedule and send updates to your workstations. If your workstation is offline during a scheduled update, your workstation will now receive and install the update when it connects to the Internet using personal network or [organization]'s network.
 
 ### Impact
 
