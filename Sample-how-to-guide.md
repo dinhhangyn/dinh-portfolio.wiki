@@ -1,4 +1,4 @@
-Below are two how-to guides created for a government agency adding multi-factor authentication (MFA) to existing procedures. The users are non-technical.
+Below are two how-to guides created for a government agency adding multi-factor authentication (MFA) to existing procedures. The users are non-technical. All identifiable information is redacted using a placeholder.
 
 ---
 
