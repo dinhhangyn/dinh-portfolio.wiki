@@ -34,7 +34,7 @@ When a user enters the letter code into [screen code], CIT generates a temp **ME
 
 ### State merge forms
 
-We do not support state merge forms.
+[Organization] IT does not support state merge forms.
 
 A Helpdesk ticket is opened for state merge forms issues, then submitted to [governing agency]'s Helpdesk at [email address]. [Governing agency] will provide an incident number. The incident number and all following correspondences from [governing agency] are documented on the Helpdesk ticket.
 
