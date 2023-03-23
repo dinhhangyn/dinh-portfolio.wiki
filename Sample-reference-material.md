@@ -8,7 +8,7 @@ Below is an excerpt from a reference page created for a non-profit's IT team. Th
 
 ## Functionality
 
-CIT merge forms are Microsoft Word .doc files located on state and local servers. The letter code is used as the file name. The merge forms use Microsoft Word's [letter merge feature](https://support.microsoft.com/en-us/topic/how-to-use-the-mail-merge-feature-in-word-to-create-and-to-print-form-letters-that-use-the-data-from-an-excel-worksheet-d8709e29-c106-2348-7e38-13eecc338679) and data source at [file path].
+CIT merge forms are Microsoft Word .doc files located on state and local servers. The letter code is used as the file name. The merge forms use Microsoft Word's [letter merge feature](https://support.microsoft.com/en-us/topic/how-to-use-the-mail-merge-feature-in-word-to-create-and-to-print-form-letters-that-use-the-data-from-an-excel-worksheet-d8709e29-c106-2348-7e38-13eecc338679) and references **MERGE.doc** at [file path] as the data source.
 
 When a user enters the letter code into [screen code], CIT generates a temp **MERGE.doc** file at the data source location. CIT then opens the .doc file in Microsoft Word. Microsoft Word executes the letter merge function and uses **MERGE.doc** to populate case information. This generates a case-specific document (.docx file) for the user.
 
