@@ -1,4 +1,4 @@
-# Announcement
+# Automated patch management deployment
 [Organization] IT is deploying automated patch management using [product] to all workstations on March 21, 2023.
 
 # What will change?
