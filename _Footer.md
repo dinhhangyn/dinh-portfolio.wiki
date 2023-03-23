@@ -1,0 +1,1 @@
+[![LinkedIn icon](https://user-images.githubusercontent.com/128557710/227103638-e643f6cd-6adf-48b0-bb2d-ef0141bee68b.png)(]https://www.linkedin.com/in/dinhhangyn/)
