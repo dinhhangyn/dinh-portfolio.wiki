@@ -1,4 +1,4 @@
-Below is an excerpt from a reference page created for a non-profit's IT team. The audience is technical. The application name is replaced by "CIT" and all identifiable information is redacted using a placeholder.
+Below is an excerpt from a reference page created for a non-profit's IT team. The audience is technical. All identifiable information is redacted using a placeholder, and the application name is replaced by "CIT."
 
 ---
 
