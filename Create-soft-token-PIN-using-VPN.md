@@ -28,7 +28,7 @@ To complete your soft token setup, create a PIN by connecting to the [organizati
 ### Create your soft token PIN
 
 1. On your laptop in the Answer: field, enter a 4 to 8-digit PIN
- > **NOTE**: Your PIN can't begin with zero.
+ > ⚠ Your PIN can't begin with zero.
 2. Click **Continue**
 3. Enter your PIN again
 4. Click Continue
