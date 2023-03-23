@@ -1,4 +1,4 @@
-Below are two how-to guides created for a government agency adopting multi-factor authentication (MFA). The users are non-technical and were provided separate documentation to explain MFA, VPN, and the authentication application.
+Below are two how-to guides created for a government agency adding multi-factor authentication (MFA) to existing procedures. The users are non-technical and were provided separate documentation to explain MFA, VPN, and the authentication application.
 
 ---
 
