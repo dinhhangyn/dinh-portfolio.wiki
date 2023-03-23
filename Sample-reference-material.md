@@ -17,10 +17,10 @@ When a user generates a document using a merge form, [CIT] generates a temp data
 ### Content
 [Screen capture of custom merge form with highlighted components] [Download link]
 
-A. [Governing agency] seal, [organization] name, and county located in header
-B. Text provided or approved by the original requestor
-C. Letter merge fields mapped to [CIT] variables
-D. Letter code, agency name, and revision date located in footer
+1. [Governing agency] seal, [organization] name, and county located in header
+2. Text provided or approved by the original requestor
+3. Letter merge fields mapped to [CIT] variables
+4. Letter code, agency name, and revision date located in footer
 
 ###
 
