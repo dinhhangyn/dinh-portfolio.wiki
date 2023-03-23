@@ -1,3 +1,7 @@
+Below is an explanation sample written for a government agency deploying automated patches. The users are non-technical.
+
+---
+
 # Automated patch management deployment
 [Organization] IT is deploying automated patch management using [product] to all workstations on March 21, 2023.
 
