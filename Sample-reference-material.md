@@ -15,6 +15,7 @@ When a user generates a document using a merge form, [CIT] generates a temp data
 ## Components
 
 ### File contents
+
 [Screen capture of custom merge form with highlighted components] [Download link]
 
 1. [Governing agency] seal, [organization] name, and county located in header
@@ -23,6 +24,7 @@ When a user generates a document using a merge form, [CIT] generates a temp data
 4. Letter code, agency name, and revision date located in footer
 
 ### [CIT] requirements
+
 1. File placed in [file path] on [CIT] servers
 2. Letter code created on [screen code]
 3. Variables entered on [screen code]
@@ -55,11 +57,13 @@ Local merge forms are located on the following servers:
 ## Resources
 
 ### Links
-* [Merge form how-to guides](#)
+
 * [Merge form samples](#)
 * [Letter code list](#)
+* [Merge form how-to guides](#)
 * [[CIT] tutorials](#)
 
 ### Contacts
+
 * [Governing agency] Helpdesk at [email address]
 * [Governing agency representative] at [phone number] and [email address]
