@@ -53,7 +53,7 @@ Your configured soft token and PIN is used to generate a random 8-digit passcode
 ## Instructions
 
 1. Connect your laptop to a personal network or hotspot
-2. On your mobile device, open the **Authenticator** application
+2. On your mobile device, open **Authenticator**
 3. In the _Enter [product] PIN_ field, enter your PIN
 4. Tap **Submit** to generate a random 8-digit passcode
 5. On your computer in the _password_ field, enter the passcode
