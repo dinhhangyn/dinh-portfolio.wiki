@@ -4,7 +4,7 @@ Below is an excerpt from a reference page created for a non-profit's IT team. Th
 
 # [CIT] merge forms
 
-**[CIT] merge forms**, **custom merge forms**, or **templates** are used in [CIT] to merge case information to generate a .docx or .pdf document. Merge forms are used by [position title] to create case-specific documents. Our users use two types of merge forms: state and local. State merge forms are approved by [committee] and managed by [governing agency]. Local merge forms are approved and managed by [organization]'s IT.
+**[CIT] merge forms**, **custom merge forms**, or **templates** are used in [CIT] to merge case information into a .docx or .pdf document. Merge forms are used by [position title] to create case-specific documents. Our users use two types of merge forms: state and local. State merge forms are approved by [committee] and managed by [governing agency]. Local merge forms are approved and managed by [organization]'s IT.
 
 ## Functionality
 
