@@ -2,15 +2,15 @@ Below is an excerpt from a reference page created for a non-profit's IT team. Th
 
 ---
 
-# [CIT] merge forms
+# CIT merge forms
 
-**[CIT] merge forms**, **custom merge forms**, or **templates** are used in [CIT] to merge case information into a .docx or .pdf document. Merge forms are used by [specific departments and groups] to create case-specific documents. Our users use two types of merge forms: state and local. State merge forms are approved by [committee] and managed by [governing agency]. Local merge forms are approved and managed by [organization]'s IT.
+**CIT merge forms**, **custom merge forms**, or **templates** are used in CIT to merge case information into a .docx or .pdf document. Merge forms are used by [specific departments and groups] to create case-specific documents. Our users use two types of merge forms: state and local. State merge forms are approved by [committee] and managed by [governing agency]. Local merge forms are approved and managed by [organization]'s IT.
 
 ## Functionality
 
-[CIT] merge forms are Microsoft Word .doc files located on the server, which use Microsoft Word's [letter merge feature](https://support.microsoft.com/en-us/topic/how-to-use-the-mail-merge-feature-in-word-to-create-and-to-print-form-letters-that-use-the-data-from-an-excel-worksheet-d8709e29-c106-2348-7e38-13eecc338679) and data source at [file path].
+CIT merge forms are Microsoft Word .doc files located on the server, which use Microsoft Word's [letter merge feature](https://support.microsoft.com/en-us/topic/how-to-use-the-mail-merge-feature-in-word-to-create-and-to-print-form-letters-that-use-the-data-from-an-excel-worksheet-d8709e29-c106-2348-7e38-13eecc338679) and data source at [file path].
 
-When a user generates a document using a merge form, [CIT] generates a temp data file at the data source location, then opens the .doc file in Microsoft Word. Microsoft Word merges the information from the temp data file, which generates a case-specific document for the user.
+When a user generates a document using a merge form, CIT generates a temp data file at the data source location, then opens the .doc file in Microsoft Word. Microsoft Word merges the information from the temp data file, which generates a case-specific document for the user.
 
 ## Components
 
@@ -20,12 +20,12 @@ When a user generates a document using a merge form, [CIT] generates a temp data
 
 1. [Governing agency] seal, [organization] name, and county located in header
 2. Text provided or approved by the original requestor
-3. Letter merge fields mapped to [CIT] variables
+3. Letter merge fields mapped to CIT variables
 4. Letter code, agency name, and revision date located in footer
 
 ### [CIT] requirements
 
-1. File placed in [file path] on [CIT] servers
+1. File placed in [file path] on CIT servers
 2. Letter code created on [screen code]
 3. Variables entered on [screen code]
 4. Variables linked to letter merge fields on [screen code]
@@ -46,7 +46,7 @@ A Helpdesk ticket is opened for local merge form issues and assigned to the desi
 The Business Analyst's tasks include:
 * [Reviewing and creating new forms](link-to-how-to-guide)
 * [Updating existing forms](link-to-how-to-guide)
-* Resolving [CIT] [issues related to forms](link-to-tickets)
+* Resolving CIT [issues related to forms](link-to-tickets)
 * Tracking [governing agency] [policies](link-to-policy-feed) affecting forms
 
 Local merge forms are located on the following servers:
@@ -61,7 +61,7 @@ Local merge forms are located on the following servers:
 * [Merge form samples](#)
 * [Letter code list](#)
 * [Merge form how-to guides](#)
-* [[CIT] tutorials](#)
+* [CIT tutorials](#)
 
 ### Contacts
 
