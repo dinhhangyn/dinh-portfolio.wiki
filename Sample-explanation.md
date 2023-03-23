@@ -1,4 +1,4 @@
-Below is an explanation sample written for a government agency implementing cloud-based automated patches. The users are non-technical.
+Below is an explanation sample written for a government agency implementing cloud-based automated patches. The users are non-technical. All identifiable information is redacted using a placeholder.
 
 ---
 
