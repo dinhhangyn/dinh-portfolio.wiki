@@ -50,9 +50,9 @@ The Business Analyst's tasks include:
 * Tracking [[governing agency] policies](link-to-policy-feed)
 
 Local merge forms are located on the following servers:
-* [Server 1]
-* [Server 2]
-* [Server 3] ...
+* [Server name 1]
+* [Server name 2]
+* [Server name 3] ...
 
 ## Resources
 
