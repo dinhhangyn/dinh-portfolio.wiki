@@ -1,4 +1,4 @@
-Hi, my name is Dinh Nguyen.
+Hi, my name is Dinh Nguyen. I'm a business analyst and technical writer in Kansas City, MO.
 
 Feel free to read my technical writing samples:
 
