@@ -1,4 +1,4 @@
-Hi, my name is Dinh.
+Hi, my name is Dinh Nguyen.
 
 Feel free to read my technical writing samples:
 
