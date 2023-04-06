@@ -2,25 +2,25 @@ Below are two how-to guides created for a government agency adding multi-factor 
 
 ---
 
-# Create soft token PIN using VPN
+# Create a soft token PIN using VPN
 
-To complete your soft token setup, create a PIN by connecting to the [organization]'s Virtual Private Network (VPN). The steps below are only required once per soft token.
+To complete your soft token setup, create a PIN by connecting to the [agency]'s Virtual Private Network (VPN). The steps below are only required once per soft token.
 
 ## What you need
-* [Organization]-issued laptop
+* [Agency]-issued laptop
 * Mobile device with [product]'s **Authenticator** app and soft token
-* Internet connection using person network or hotspot
+* Internet connection using a personal network or hotspot
 
 ## Instructions
 
 ### Step 1: Connect your laptop to a personal network or hotspot
 
-### Step 2: Connect to the [organization]'s network using [VPN application]
+### Step 2: Connect to the [agency]'s network using [VPN application]
 
 1. In the bottom-right corner of your taskbar, click the **^** icon
 2. Left-click the [VPN application] icon
 3. Click **Connect**
-4. In the _username_ field, enter your [organization] network ID
+4. In the _username_ field, enter your [agency] network ID
 
 ### Step 3: Generate and enter your first randomly generated passcode
 
@@ -48,13 +48,13 @@ Contact Helpdesk at [phone number] or [email address] for assistance.
 
 # Connect to VPN with configured soft token
 
-Your configured soft token and PIN is used to generate a random 8-digit passcode to connect to [organization]'s VPN.
+Your configured soft token and PIN is used to generate a random 8-digit passcode to connect to [agency]'s VPN.
 
 ## What you need
 
-* [Organization]-issued laptop
+* [Agency]-issued laptop
 * Mobile device with [product]'s **Authenticator** app and soft token
-* Internet connection using person network or hotspot
+* Internet connection using a personal network or hotspot
 
 ## Instructions
 
