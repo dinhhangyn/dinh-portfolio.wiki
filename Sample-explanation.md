@@ -11,7 +11,7 @@ Once a patch is available, your workstation will download and install the patch 
 
 ### Impact
 
-Automated patches help provide the latest system and security updates to your workstations, even when your workstation is off-premise. Automatic patching minimizes delays and interruptions by eliminating in-person appointments with a technician to install missed updates.
+Automated patches help provide the latest system and security updates to your workstations, even when your workstation is off-premise. Automatic patches minimize delays and interruptions by eliminating in-person appointments with a technician to install missed patches.
 
 ### Your experience
 
