@@ -26,12 +26,12 @@ To complete your soft token setup, create a PIN by connecting to the [agency]'s 
 
 1. On your mobile device, open **Authenticator**
 2. Tap **Submit** to generate a random 8-digit passcode
-3. On your laptop in the _password_ field, enter the generated passcode without spaces
+3. On your laptop, in the _password_ field, enter the generated passcode without spaces
 4. Click **OK**
 
 ### Step 4: Create your soft token PIN
 
-1. On your laptop in the _Answer:_ field, enter a 4 to 8-digit PIN
+1. On your laptop, in the _Answer:_ field, enter a 4 to 8-digit PIN
  > ⚠ Your PIN can't begin with zero.
 2. Click **Continue**
 3. Enter your PIN again
@@ -48,7 +48,7 @@ Contact Helpdesk at [phone number] or [email address] for assistance.
 
 # Connect to VPN with configured soft token
 
-Your configured soft token and PIN is used to generate a random 8-digit passcode to connect to [agency]'s VPN.
+Your configured soft token and PIN generate a random 8-digit passcode to connect to [agency]'s VPN.
 
 ## What you need
 
@@ -62,7 +62,7 @@ Your configured soft token and PIN is used to generate a random 8-digit passcode
 2. On your mobile device, open **Authenticator**
 3. In the _Enter [product] PIN_ field, enter your PIN
 4. Tap **Submit** to generate a random 8-digit passcode
-5. On your computer in the _password_ field, enter the passcode
+5. On your computer, in the _password_ field, enter the passcode
 6. Click **OK**
 > **NOTE**: If "_login failed_" appears, try again and ensure your generated passcode is entered before the 60-second timer ends. If "_login failed_" appears again, contact Helpdesk.
 
