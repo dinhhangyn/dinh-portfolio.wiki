@@ -1,16 +1,16 @@
-Below is an excerpt from a reference page created for a non-profit's IT team. The audience is technical. All identifiable information is redacted using a placeholder, and the application name is replaced by "CIT."
+Below is an excerpt from a reference page created for a non-profit's IT team. The audience is technical. All identifiable information is redacted using a placeholder, and the application name is replaced with "ABC."
 
 ---
 
-# CIT merge forms
+# [ABC] merge forms
 
-**CIT merge forms**, **custom merge forms**, or **templates** are used in CIT to merge case information into a .docx or .pdf file. Merge forms are used by [specific departments and groups] to generate case-specific documents. All merge forms are assigned a letter code and title. Our users use two types of merge forms: state and local. State merge forms are approved by [committee] and managed by [governing agency]. Local merge forms are approved and managed by [organization]'s IT.
+**[ABC] merge forms**, **custom merge forms**, or **templates** are used in [ABC] to merge case information into a .docx or .pdf file. Merge forms are used by [specific departments and groups] to generate case-specific documents. All merge forms are assigned a letter code and title. Our users use two types of merge forms: state and local. State merge forms are approved by [committee] and managed by [governing agency]. Local merge forms are supported and operated by [organization]'s IT.
 
 ## Functionality
 
-CIT merge forms are Microsoft Word .doc files located on state and local servers. The letter code is used as the file name. The merge forms use Microsoft Word's [letter merge feature](https://support.microsoft.com/en-us/topic/how-to-use-the-mail-merge-feature-in-word-to-create-and-to-print-form-letters-that-use-the-data-from-an-excel-worksheet-d8709e29-c106-2348-7e38-13eecc338679) and references **MERGE.doc** at [file path] as the data source.
+[ABC] merge forms are Microsoft Word .doc files on state and local servers. The letter code is used as the file name. The merge forms use Microsoft Word's [letter merge feature](https://support.microsoft.com/en-us/topic/how-to-use-the-mail-merge-feature-in-word-to-create-and-to-print-form-letters-that-use-the-data-from-an-excel-worksheet-d8709e29-c106-2348-7e38-13eecc338679) and references **MERGE.doc** at [file path] as the data source.
 
-When a user enters the letter code into [screen code], CIT generates a temp **MERGE.doc** file at the data source location. CIT then opens the .doc file in Microsoft Word. Microsoft Word executes the letter merge function and uses **MERGE.doc** to populate case information. This generates a case-specific document (.docx file) for the user.
+When a user enters the letter code into [ABC]'s document generation screen, CIT generates a temp **MERGE.doc** file at the data source location. [ABC] then opens the .doc file in Microsoft Word. Microsoft Word executes the letter merge function and uses **MERGE.doc** to populate case information. This generates a case-specific document (.docx file) for the user.
 
 ## Components
 
@@ -18,10 +18,10 @@ When a user enters the letter code into [screen code], CIT generates a temp **ME
 
 [Screen capture of custom merge form with highlighted components] [Download link]
 
-1. [Governing agency] seal, [organization] name, and county located in header
+1. [Governing agency] seal, [organization] name, and county located in the header
 2. Text provided or approved by the original requestor
-3. Letter merge fields mapped to CIT variables
-4. Letter code, agency name, and revision date located in footer
+3. Letter merge fields mapped to [ABC] variables
+4. Letter code, agency name, and revision date are located in the footer
 
 ### CIT requirements
 
@@ -41,12 +41,12 @@ A Helpdesk ticket is opened for state merge forms issues, then submitted to [gov
 ### Local merge forms
 
 A Helpdesk ticket is opened for local merge form issues and assigned to the designated Business Analyst.
-> **NOTE**: The Business Analyst are expected to collaborate with the user, Development team, Admins, or [governing agency] and assign sub-tasks as needed to resolve local merge form issues.
+> **NOTE**: The Business Analyst must collaborate with the user, Development team, Admins, or [governing agency] and assign sub-tasks to resolve local merge form issues.
 
 The Business Analyst's tasks include:
 * [Reviewing and creating new forms](link-to-how-to-guide)
 * [Updating existing forms](link-to-how-to-guide)
-* Resolving [CIT issues related to forms](link-to-tickets)
+* Resolving [[ABC] issues related to forms](link-to-tickets)
 * Tracking [[governing agency] policies](link-to-policy-feed)
 
 Local merge forms are located on the following servers:
