@@ -16,7 +16,7 @@ When a user enters the letter code into [ABC]'s document generation screen, CIT 
 
 ### File contents
 
-[Screen capture of custom merge form with highlighted components] [Download link]
+[Screen capture of custom merge form with highlighted components]
 
 1. [Governing agency] seal, [organization] name, and county located in the header
 2. Text provided or approved by the original requestor
