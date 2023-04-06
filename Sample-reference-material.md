@@ -4,11 +4,11 @@ Below is an excerpt from a reference page created for a non-profit's IT team. Th
 
 # [ABC] merge forms
 
-**[ABC] merge forms**, **custom merge forms**, or **templates** are used in [ABC] to merge case information into a .docx or .pdf file. Merge forms are used by [specific departments and groups] to generate case-specific documents. All merge forms are assigned a letter code and title. Our users use two types of merge forms: state and local. State merge forms are approved by [committee] and managed by [governing agency]. Local merge forms are supported and operated by [organization]'s IT.
+**[ABC] merge forms**, **custom merge forms**, or **templates** are used in [ABC] to merge case information into a .docx or .pdf file. Clerks use merge forms to generate case-specific documents. All merge forms are assigned a letter code and title. Our users use two types of merge forms: state and local. State merge forms are approved by [committee name] and managed by [governing agency]. Local merge forms are supported and operated by [organization]'s IT.
 
 ## Functionality
 
-[ABC] merge forms are Microsoft Word .doc files on state and local servers. The letter code is used as the file name. The merge forms use Microsoft Word's [letter merge feature](https://support.microsoft.com/en-us/topic/how-to-use-the-mail-merge-feature-in-word-to-create-and-to-print-form-letters-that-use-the-data-from-an-excel-worksheet-d8709e29-c106-2348-7e38-13eecc338679) and references **MERGE.doc** at [file path] as the data source.
+[ABC] merge forms are Microsoft Word .doc files on state and local servers. Each merge form is designated a letter code. The letter code is used as the file name. The merge forms use Microsoft Word's [letter merge feature](https://support.microsoft.com/en-us/topic/how-to-use-the-mail-merge-feature-in-word-to-create-and-to-print-form-letters-that-use-the-data-from-an-excel-worksheet-d8709e29-c106-2348-7e38-13eecc338679) and references **MERGE.doc** at [file path] as the data source.
 
 When a user enters the letter code into [ABC]'s document generation screen, CIT generates a temp **MERGE.doc** file at the data source location. [ABC] then opens the .doc file in Microsoft Word. Microsoft Word executes the letter merge function and uses **MERGE.doc** to populate case information. This generates a case-specific document (.docx file) for the user.
 
@@ -25,7 +25,7 @@ When a user enters the letter code into [ABC]'s document generation screen, CIT 
 
 ### CIT requirements
 
-1. File placed in [_file path_] on CIT servers
+1. Merge form file (.doc) placed in [_file path_] on CIT servers
 2. Letter code created on [**screen code**]
 3. Variables entered on [**screen code**]
 4. Variables linked to letter merge fields on [**screen code**]
